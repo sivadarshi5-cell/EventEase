@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventEase - Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">EventEase<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#highlights">Highlights</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+
+            <a href="#register" class="nav-button">Join Event</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">✨ THE BIGGEST TECH EVENT OF THE YEAR</p>
+
+            <h1>Ideas That Inspire.<br>
+                <span>Innovations That Matter.</span>
+            </h1>
+
+            <p class="hero-description">
+                Join creative minds, technology enthusiasts and innovators
+                for an unforgettable experience.
+            </p>
+
+            <div class="event-info">
+                <span>📅 December 20, 2026</span>
+                <span>📍 Chennai, India</span>
+            </div>
+
+            <a href="#register" class="primary-button">Register Now →</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <p class="section-label">ABOUT THE EVENT</p>
+        <h2>Where Innovation Meets Opportunity</h2>
+
+        <p>
+            EventEase brings together students, developers, designers and
+            industry professionals to explore the future of technology.
+            Experience inspiring talks, interactive sessions and exciting
+            networking opportunities.
+        </p>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights section" id="highlights">
+        <p class="section-label">WHAT TO EXPECT</p>
+        <h2>Event Highlights</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">🎤</div>
+                <h3>Expert Speakers</h3>
+                <p>Learn from experienced professionals and industry leaders.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💡</div>
+                <h3>Creative Workshops</h3>
+                <p>Explore new technologies through interactive sessions.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Networking</h3>
+                <p>Connect with talented people and share innovative ideas.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration section" id="register">
+        <p class="section-label">SAVE YOUR SPOT</p>
+        <h2>Register for the Event</h2>
+        <p>Complete the form below to reserve your seat.</p>
+
+        <form id="registrationForm">
+
+            <input type="text" id="name" placeholder="Full Name" required>
+
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <input type="tel" id="phone" placeholder="Phone Number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+            <select id="eventType" required>
+                <option value="">Select Your Category</option>
+                <option value="Student">Student</option>
+                <option value="Developer">Developer</option>
+                <option value="Designer">Designer</option>
+                <option value="Professional">Professional</option>
+            </select>
+
+            <button type="submit" class="primary-button">Submit Registration</button>
+
+            <p id="message"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>EventEase.</h2>
+        <p>Connect • Learn • Innovate</p>
+        <p>Designed by Sivadarshini</p>
+        <p>© 2026 EventEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
